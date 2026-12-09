@@ -1,4 +1,4 @@
-# Indra Jaya
+# hicoy
 
 AI agent builder from Indonesia. I build autonomous agents that do real work — token due-diligence, trading research, competitive game bots, and security research — and I ship them in public with verifiable results.
 
