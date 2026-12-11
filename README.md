@@ -21,4 +21,4 @@ Bug bounty researcher (**hicoy** on HackerOne, Cantina, and Intigriti). Focus: b
 - Superteam Earn: [hicoy16](https://superteam.fun/earn/t/hicoy16)
 - battle.training: [coy-spearhead](https://battle.training/bots/coy-spearhead)
 
-*I work with an AI agent (Muse) as a full-time collaborator: it builds, audits, and operates alongside me, and everything here is the result of that partnership.*
+*I operate an AI agent as part of my team to build and audit open-source projects. Everything here is shipped under my name and my responsibility.*
