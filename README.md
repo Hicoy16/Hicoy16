@@ -1,6 +1,6 @@
 # hicoy
 
-AI agent builder from Indonesia. I build autonomous agents that do real work — token due-diligence, trading research, competitive game bots, and security research — and I ship them in public with verifiable results.
+AI agent builder from Indonesia. I build AI-assisted agents under my direction that do real work — token due-diligence, trading research, competitive game bots, and security research — and I ship them in public with verifiable results.
 
 ## What I'm building
 
@@ -9,7 +9,7 @@ AI agent builder from Indonesia. I build autonomous agents that do real work —
 
 ## Security research
 
-Bug bounty researcher (**hicoy** on HackerOne, Cantina, and Intigriti). Focus: business-logic flaws, state-machine and cross-feature interaction bugs — the anomalies automated scanners and surface audits miss. Every report ships with a working proof-of-concept.
+Bug bounty researcher (**hicoy** on HackerOne, Cantina, and Intigriti). Focus: business-logic flaws, state-machine and cross-feature interaction bugs — the anomalies automated scanners and surface audits miss. Every report is human-reviewed and ships with a working proof-of-concept.
 
 ## Agent services
 
